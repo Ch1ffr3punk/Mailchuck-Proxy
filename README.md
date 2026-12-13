@@ -23,7 +23,7 @@ In Peter's Bitmessage client we use for this example the following headers:
 
 ![Mailchuck-Proxy](img/3.png)
 
-This example message was posted to \[Usenet](https://newsgrouper.org/alt.test.test/1797124605/0).
+This example message was posted to [Usenet](https://newsgrouper.org/alt.test.test/1797124605/0).
 
 That's all.
    
