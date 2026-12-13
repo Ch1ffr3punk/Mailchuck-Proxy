@@ -1,6 +1,6 @@
 # Mailchuck Proxy
 
-Mailchuck Proxy is intended for users of \[Peter's](https://x.com/PeterSurda) \[Bitmessage](https://github.com/Bitmessage/PyBitmessage) client, having a paid Mailchuck account.   
+Mailchuck Proxy is intended for users of [Peter's](https://x.com/PeterSurda) [Bitmessage](https://github.com/Bitmessage/PyBitmessage) client, having a paid Mailchuck account.   
 
 ## Workflow
 
