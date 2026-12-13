@@ -1,0 +1,20 @@
+--- FILE HASHES (RIPEMD-160) ---
+LICENSE: 304c26c26e8af4d60f1e0818baa73f8ac9b511fd
+README.md: e1b25c68d04c1aab535941c360057b1f326435a6
+img\1.png: 7fac9385b847e0c979031092cef6fde2ec434023
+img\2.png: be8b7e92abc847296ce4df2702c17fb3d4a662d1
+img\3.png: f3a55e37a9e69b54f6377ec39a2904800367efa2
+mp\go.mod: b4cf5795e5c1d2529ac936471179f835473f6a47
+mp\go.sum: 5219f90484fffb42c4a9456bf0dc3e20c8f402fa
+mp\mp.go: 29d2743f7499a7191d28a5917c9b33486559fcc2
+mp\procmailrc: 52c453e9852e504cfc855b17f60ec1b9119dbf5b
+mpe\MPE\Makefile: e5f24e524dd2a6dfa9d6a0e27c0e85ce6a7121fa
+mpe\MPE\usr\local\share\applications\.desktop: c7aafc74c9617b80596d173fdf3435595c02e7b4
+mpe\MPE\usr\local\share\pixmaps\.png: 73071af0842fbf5695462356699a918c026a97f7
+mpe\go.mod: a5a7707a989e20dd269edb536ab472fa67164b16
+mpe\go.sum: 994f3e218010c44c12d378db5b88dddeadcc5ff7
+mpe\mpe.go: 9e3a97df2feb6f3e5027c8f3dd0b256b0db463ed
+mpe\mpe.png: 73071af0842fbf5695462356699a918c026a97f7
+
+--- ROOT HASH (RIPEMD-160) ---
+799853073875200bc9645a2e47cea6183b14aa2b

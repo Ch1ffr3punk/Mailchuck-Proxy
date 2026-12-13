@@ -1,0 +1,17 @@
+SHELL=/bin/sh
+
+:0
+* ^Return-Path:.*@mailchuck\.com
+* ^From:.*@mailchuck\.com
+* ^Subject:.*none
+* ^Authentication-Results:.*dkim=pass
+{
+    :0fw
+    | /home/anonymous/mp
+
+    :0
+    | /usr/sbin/sendmail -t
+}
+
+:0E
+/dev/null
